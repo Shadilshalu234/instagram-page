@@ -1,0 +1,186 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.body {
+    background-color: rgb(225, 230, 235);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid gray;
+    background-color: white;
+    height: 30px;
+    align-items: center;
+}
+
+.right-section {
+    display: flex;
+}
+
+.left-section {
+    font-family: bold;
+}
+
+.img-1 {
+    height: ;
+}
+
+.scroll {
+    background-color: white;
+    height: 70px;
+    width: 250px;
+    margin-left: 30px;
+    display: flex;
+    overflow-x: scroll;
+    white-space: nowrap;
+    overflow-y: hidden;
+    margin-top: 20px;
+   
+    
+
+}
+
+.no-1 {
+    background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 45px;
+    width: 55px;
+    border: 2px solid black;
+    border-radius: 60px;
+}
+
+.no-2 {
+    background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 45px;
+    width: 55px;
+    border: 2px solid black;
+    border-radius: 50px;
+    margin-left:3%;
+}
+
+.no-3 {
+    background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 45px;
+    width: 55px;
+    border: 2px solid black;
+    border-radius: 50px;
+    margin-left:3%;
+}
+
+.no-4 {
+    background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 45px;
+    width: 55px;
+    border: 2px solid black;
+    border-radius: 50px;
+    margin-left:3%;
+}
+
+.no-5 {
+    background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 45px;
+    width: 55px;
+    border: 2px solid black;
+    border-radius: 50px;
+    margin-left:3%;
+}
+.no-6{
+    background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 45px;
+    width: 55px;
+    border: 2px solid black;
+    border-radius: 50px;
+    margin-left:3%;
+}
+
+.pic {
+    background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 45px;
+    width: 45px;
+    border: 2px solid black;
+    border-radius: 50px;
+  
+}
+
+
+.main {
+    
+    margin-left: 25%;
+    background-color: rgb(255, 255, 255);
+    width: 40%;
+    height: 630px;
+    border-radius: 10px;
+    border: 3px thin;
+    margin-top: -5%;
+}
+.group{
+    display: flex;
+    padding-left: 20px;
+    padding-top: 5px;
+}
+.pic-og{
+    width: 511px;
+    height: 500px;
+}
+
+.sub {
+    padding-top: 8px;
+    display: flex;
+    
+}
+
+.picture {
+width: 300px;
+height: 500px;
+    
+}
+.user{
+    height:40px;
+    padding-top: 15px;
+}
+.last{
+    display: flex;
+}
+.suggetion{
+    width: 23%;
+    float: right;
+    margin-bottom: ;
+    background-color: white;
+    border-radius: 10px;
+    height: 600px;
+    margin-top: -47%;
+    margin-right: 20px;
+    padding-left: 20px;
+}
+.no-7{
+     background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 50px;
+}
+
+.no-8{
+     background-image: url(https://www.shutterstock.com/image-photo/aesthetic-wallpaper-pics-flowers-600nw-2570057901.jpg);
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    border-radius: 50px;
+}
+.No-7{
+    display: flex;
+}
+.No-8{
+    display: flex;
+}
+.one{
+    padding-top: 15px;
+}
+.two{
+    padding-top: 15px;
+}
+.pp{
+    padding-top: 4px;
+}
